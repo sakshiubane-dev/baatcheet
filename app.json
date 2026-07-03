@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "BaatCheet",
+    "slug": "your-app",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "sdkVersion": "52.0.0",
+    "platforms": ["ios", "android"],
+    "updates": {
+      "enabled": true
+    },
+    "assetBundlePatterns": ["**/*"],
+    "plugins": ["expo-font", "expo-av"]
+  }
+}
+
